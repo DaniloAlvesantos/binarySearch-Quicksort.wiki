@@ -2,6 +2,7 @@ Bem-vindo a wiki do repositório ***ordena-o_e_busca***. Nesta documentação, e
 
 ## Páginas
 [Referências](Referências)
+[Pesquisa Binária](Pesquisa-Binária)
 
 
 ***
