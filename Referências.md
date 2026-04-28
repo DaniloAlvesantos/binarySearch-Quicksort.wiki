@@ -1,4 +1,3 @@
-# Referências
 Abaixo se encontra as fontes de dados que foram usados para a idealização desta revisão sistemática.
 
 ## Fontes
