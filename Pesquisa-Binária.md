@@ -33,7 +33,7 @@ Observe que as variáveis ***inicial, meio e final*** são ponteiros que irão d
    - > 7 é igual a 7 ? Verdadeiro
 > Encontramos o valor em apenas 2 passos!
 
-## Matemática
+### Matemática
 Com base matemática, podemos calcular a quantidade máxima de passos que será realizado pelo algoritmo para encontrar o valor de X. Para calcular, utilizaremos o ***log de base 2***.
 
 <img width="452" height="123" alt="Screenshot 2026-04-28 at 14 24 59" src="https://github.com/user-attachments/assets/09d5f2c7-e323-4fc1-8c2d-cc9bd94fe6c0" />
@@ -43,3 +43,47 @@ Aproximadamente, fazemos 3 comparações para encontrar um valor dentro de uma l
 Observe na imagem abaixo, que em uma lista de 1000 posições, será realizado aproximadamente 9 comparações, podemos encontrar o valor dentro da lista.
 
 <img width="465" height="124" alt="Screenshot 2026-04-28 at 14 28 57" src="https://github.com/user-attachments/assets/d31ccacc-d23d-43e3-960d-819be99bbcfa" />
+
+---
+
+## Código
+```python
+def binarySearch(arr, x):
+   low = 0
+   high = len(arr) - 1
+  
+   while low <= high:
+       mid = low + (high - low) // 2
+
+       if arr[mid] == x:
+            return mid
+       elif arr[mid] < x:
+       # x é maior que o meio, ignoramos o lado esquerdo
+            low = mid + 1
+       else:
+       # x é menor que o meio, ignoramos o lado direito
+            high = mid - 1
+
+   return -1
+```
+
+Para encontrar o meio fazemos:
+
+1. high - low
+   - Calcular o tamanho do intervalo
+2. (high - low) // 2
+   - Pegamos a metade do intervalo. "// 2" é o operador de divisão inteiro ( floor division ), servindo para arredondar a divisão para baixo
+3. low + ...
+   - Desloca essa metade a partir do inicio
+
+```python
+low = 2
+high = 10
+
+mid = 2 + (10 - 2) // 2
+mid = 2 + 8 // 2
+mid = 2 + 4
+mid = 6
+```
+
+O meio entre 2 e 10 é 6.
