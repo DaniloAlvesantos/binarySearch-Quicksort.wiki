@@ -1,7 +1,7 @@
-Nesta página se encontra os criterios usado para a criação desda documentação e por busca de fontes e documentos.
+Nesta página, encontram-se os critérios utilizados para a criação desta documentação, bem como para a seleção de fontes e documentos bibliográficos.
 
 ### Páginas de critérios:
-- [Critérios - Pesquisa Binária](Critérios--‐-Pesquisa-Binária)
-- [Critérios de exclusão](Critérios-de-exclusão)
-- [Critérios de inclusão](Critérios-de-inclusão)
-- [Critérios - Quicksort](Critérios-‐-Quicksort)
+- [Critérios de inclusão](Critérios-de-inclusão):Definições sobre o que foi aceito (período 2019-2026, idiomas e tipos de fontes).
+- [Critérios de exclusão](Critérios-de-exclusão):Definições sobre o que foi descartado (falta de rigor técnico, duplicatas ou fora do escopo).
+- [Critérios - Pesquisa Binária](Critérios--‐-Pesquisa-Binária):Termos, sinônimos e strings de busca específicos para o algoritmo de busca binária.
+- [Critérios - Quicksort](Critérios-‐-Quicksort):Termos, sinônimos e strings de busca específicos para o algoritmo Quicksort.
