@@ -11,10 +11,12 @@
 
 ## String de busca
 - Inglês
+- Resultados: ```18,800 results (0.04 sec)```
 ```
 ("binary search" OR "half-interval search" OR "binary chop" OR "logarithmic search") AND ("algorithm" OR "optimization" OR "data structure")
 ```
 - Português
+- Resultados: ```930 results (0.10 sec)```
 ```
 ("busca binária" OR "busca por intervalo médio" OR "corte binário" OR "busca logarítmica") AND ("algoritmo" OR "otimização" OR "estrutura de dados")
 ```
