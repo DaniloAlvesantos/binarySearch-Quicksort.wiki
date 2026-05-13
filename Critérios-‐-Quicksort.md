@@ -12,10 +12,12 @@
 
 ## String de busca
 - Inglês
+- Resultados: ```30,200 results (0.16 sec)```
 ```
 ("quicksort" OR "quick sort" OR "partition-exchange sort") AND ("algorithm" OR "optimization" OR "data structure")
 ```
 - Português
+- Resultados: ```1,490 results (0.08 sec)```
 ```
 ("quicksort" OR "ordenacao rapida" OR "ordenacao por particionamento") AND ("algoritmo" OR "otimizacao" OR "estrutura de dados")
 ```
