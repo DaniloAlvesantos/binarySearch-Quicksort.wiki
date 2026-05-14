@@ -11,7 +11,7 @@ Abaixo encontram-se as fontes de dados utilizadas para a idealização desta rev
 | **Reis, Fábio.** *Pesquisa Binária em Vetores Parte 1 - Funcionamento*. Bóson Treinamentos, 2021. | Vídeo | **4.5 / 6.0** | [Assistir](https://www.youtube.com/watch?v=wuhGdIeWRjc) |
 | **Galego, Augusto.** *Quicksort: Implementação e Explicação*. Augusto Galego, 2023. | Vídeo | **4.0 / 6.0** | [Assistir](https://www.youtube.com/watch?v=nV_WE8SEuGE) |
 |**SHABBIR, Attia et al.** *A Review of Algorithms’s Complexities on Different Valued Sorted and Unsorted Data*. ICIT, 2023.| Artigo |**6.0/6.0** | [Acessar](https://doi.org/10.1109/ICIT59216.2023.10335840)|
-| **BERTOLI, M. C. et al.** *Implementação do Algoritmo de Busca Binária em versões serial e concorrente nas linguagens C++ e Java.* FETEC, 2024. | Anais | **5.0/6.0** | Publicação Acadêmica |
+| **BERTOLI, M. C. et al.** *Implementação do Algoritmo de Busca Binária em versões serial e concorrente nas linguagens C++ e Java.* FETEC, 2024. | Anais | **5.0/6.0** | [Acessar](https://publicacoes.ifc.edu.br/index.php/fetec/article/view/6183) |
 
 
 ## Tipos de Referências
