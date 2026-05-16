@@ -1,3 +1,12 @@
+# Documentação do Projeto
+
+## Páginas
+- [[Especificacao-do-Projeto]]
+- [[Resumo-das-Referencias]]
+- [[Modelo-de-Formulario-de-Teste]]
+
+
+
 Bem-vindo a wiki do repositório ***binarySearch-Quicksort***. Nesta documentação, estamos abordando 2 algoritmos ***Busca Binária (binary search) e Quicksort***, ambos pertencem à mesma técnica *"Dividir para conquistar"*.
 
 ## Páginas
