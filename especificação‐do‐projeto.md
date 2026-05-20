@@ -1,23 +1,11 @@
-# Especificação do Projeto
-
-## Linguagem de Programação
-- Java
-- Python
-
-## Objetivo
-Implementar e comparar os algoritmos:
-- Busca Binária
-- QuickSort
-
-## Funcionalidades
-- Ordenação de vetores
-- Busca de elementos
-- Comparação de desempenho
-
 ## Tecnologias Utilizadas
-- GitHub
-- VS Code
-- Java JDK
 
-## Design Pattern
-- Strategy Pattern
+O projeto foi desenvolvido utilizando as seguintes tecnologias:
+
+- PHP como linguagem de programação principal;
+- HTML para estruturação das páginas;
+- CSS para estilização;
+- Bootstrap para responsividade e interface;
+- Arquitetura MVC como padrão de desenvolvimento.
+
+Essas tecnologias permitem uma aplicação organizada, responsiva e de fácil manutenção.
