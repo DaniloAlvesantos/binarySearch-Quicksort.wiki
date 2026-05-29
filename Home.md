@@ -6,13 +6,10 @@ Bem-vindo a wiki do repositório ***binarySearch-Quicksort***. Nesta documentaç
 - [Quicksort](Quicksort)
 - [Referências](Referências)
 - [Resumo](Resumo)
-
-# Documentação do Projeto
-
-## Páginas
-- [[Especificacao-do-Projeto]]
-- [[Resumo-das-Referencias]]
-- [[Modelo-de-Formulario-de-Teste]]
+- [Especificação do Projeto](Especificacao-do-Projeto)
+- [Resumo das Referências](Resumo-das-Referencias)
+- [Modelo de Formulário de Teste](Modelo-de-Formulario-de-Teste)
+- [Relatório de Testes de Software](Relatório-de-Testes-de-Software)
 
 ***
 ## Colaboradores
