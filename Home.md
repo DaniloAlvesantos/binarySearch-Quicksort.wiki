@@ -1,15 +1,15 @@
 Bem-vindo a wiki do repositório ***binarySearch-Quicksort***. Nesta documentação, estamos abordando 2 algoritmos ***Busca Binária (binary search) e Quicksort***, ambos pertencem à mesma técnica *"Dividir para conquistar"*.
 
 ## Páginas
-- [Critérios](Critérios)
-- [Pesquisa Binária](Pesquisa-Binária)
-- [Quicksort](Quicksort)
-- [Referências](Referências)
-- [Resumo](Resumo)
-- [Especificação do Projeto](Especificacao-do-Projeto)
-- [Resumo das Referências](Resumo-das-Referencias)
-- [Modelo de Formulário de Teste](Modelo-de-Formulario-de-Teste)
-- [Relatório de Testes de Software](Relatório-de-Testes-de-Software)
+- [Critérios](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Crit%C3%A9rios)
+- [Pesquisa Binária](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Pesquisa-Bin%C3%A1ria)
+- [Quicksort](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Quicksort)
+- [Referências](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Refer%C3%AAncias)
+- [Resumo](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Resumo)
+- [Especificação do Projeto](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Especifica%C3%A7%C3%A3o-do-projeto)
+- [Resumo das Referências](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Resumo-das-Refer%C3%AAncias)
+- [Modelo de Formulário de Teste](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Formul%C3%A1rio-de-teste)
+- [Relatório de Testes de Software](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Relat%C3%B3rio-de-Testes-de-Software)
 
 ***
 ## Colaboradores
