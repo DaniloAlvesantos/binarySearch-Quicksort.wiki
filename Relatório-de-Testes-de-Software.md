@@ -1,5 +1,3 @@
-# 🧪 Relatório de Testes de Software Completo — BinaryLibrary
-
 Este relatório documenta a especificação, execução e validação da suíte de testes de software para o sistema **BinaryLibrary**, correlacionando as rotas da aplicação, regras de negócio e os algoritmos de ordenação e busca às suas respectivas *Issues*.
 
 ---
