@@ -1,5 +1,7 @@
 Bem-vindo a wiki do repositório ***binarySearch-Quicksort***. Nesta documentação, estamos abordando 2 algoritmos ***Busca Binária (binary search) e Quicksort***, ambos pertencem à mesma técnica *"Dividir para conquistar"*.
 
+[Link do artigo](https://zenodo.org/records/21383909)
+
 ## Páginas
 - [Critérios](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Crit%C3%A9rios)
 - [Pesquisa Binária](https://github.com/DaniloAlvesantos/binarySearch-Quicksort/wiki/Pesquisa-Bin%C3%A1ria)
